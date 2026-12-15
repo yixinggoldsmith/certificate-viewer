@@ -16,35 +16,32 @@
   }
   .v {
     position: absolute; left: 62.9%; transform: translateY(-50%);
-    font-size: 4.8cqw; white-space: nowrap; visibility: hidden;
+    font-size: 4.8cqw; white-space: nowrap; 
+    max-width: 38%; visibility: hidden;
   }
   #cert.ready .v { visibility: visible; }
   /* vertical centre of each row, as % of slide height */
   #certNo    { top: 43.5%; }
-  #weight    { top: 48.6%; }
-  #width     { top: 53.9%; }
-  #length    { top: 59.3%; }
-  #thickness { top: 64.5%; }
+  #metal     { top: 53.7%; }
+  #weight    { top: 59.8%; }
   #fineness  { top: 69.9%; }
   #msg { position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
          font-size: 5cqw; text-align: center; background: rgba(255,255,255,.9); }
 </style>
 </head>
 <body>
+  //Certificate no, metal, weight, fineness
 <div id="cert">
   <div class="v" id="certNo"></div>
+  <div class="v" id="metal"></div>
   <div class="v" id="weight"></div>
-  <div class="v" id="width"></div>
-  <div class="v" id="length"></div>
-  <div class="v" id="thickness"></div>
   <div class="v" id="fineness"></div>
   <div id="msg"></div>
 </div>
 <script>
 const API = 'https://script.google.com/macros/s/AKfycbzmRAOc8CT05-5dMfs2JwoQzb3spMXB1h1x-RDJPyl0-8rczRkb_Uy_tGWrCaIyrnGWcA/exec';
 const MAP = {
-  certNo: 'Certificate Number', weight: 'Weight', width: 'Width',
-  length: 'Length', thickness: 'Thickness', fineness: 'Fineness'
+  certNo: 'Certificate Number', metal: 'Metal', weight: 'Weight', fineness: 'Fineness'
 };
 const cert = document.getElementById('cert');
 const msg = document.getElementById('msg');
